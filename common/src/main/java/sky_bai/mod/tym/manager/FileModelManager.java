@@ -169,8 +169,8 @@ public class FileModelManager {
         for (File f : files) {
             String file_name = f.getName();
             switch (file_name) {
-                case "main.gltf", "main.gld" -> model = IOManager.theFileToBytes(f);
-                case "arm.gltf", "arm.gld" -> arm_model = IOManager.theFileToBytes(f);
+                case "main.gltf", "main.glb" -> model = IOManager.theFileToBytes(f);
+                case "arm.gltf", "arm.glb" -> arm_model = IOManager.theFileToBytes(f);
                 case "main.animation.json" -> amin_json = IOManager.readJsonString(f);
                 default -> {
                     if (file_name.endsWith(".png") || file_name.endsWith(".jpg"))
